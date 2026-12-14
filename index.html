@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Allianz Zero Emissions · Bonos de carbono desde Chile</title>
+<meta name="description" content="Intermediación de bonos de carbono y desarrollo de proyectos de reducción de emisiones desde Chile, desde 2008.">
+<meta name="theme-color" content="#0e2219">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noche:#0e2219; --bosque:#163126; --bosque2:#1e3f31; --musgo:#5d8858; --brote:#b4d39a;
+  --papel:#f4f1e9; --papel2:#e9e4d7; --blanco:#fbfaf6; --tinta:#16201a; --suave:#56625a; --linea:#d9d3c4;
+  --cobre:#b8823a;
+  --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,sans-serif;
+  --wrap:1200px; --gut:max(20px,4vw);
+}
+html[lang="ja"]{ --serif:"Noto Serif JP","Fraunces",serif; --sans:"Noto Sans JP","Inter",sans-serif; }
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+html[lang="ja"] body{font-size:16px;line-height:1.9}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
+.eti{font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--musgo);margin:0 0 18px;display:flex;align-items:center;gap:10px}
+.eti::before{content:"";width:22px;height:1px;background:currentColor}
+html[lang="ja"] .eti{letter-spacing:.08em}
+h1,h2,h3{text-wrap:balance}
+h2{font:400 clamp(30px,3.5vw,46px)/1.1 var(--serif);margin:0 0 20px;letter-spacing:-.012em}
+html[lang="ja"] h2{font-size:clamp(24px,2.8vw,36px);line-height:1.45;letter-spacing:0;font-weight:600}
+.intro{max-width:58ch;color:var(--suave);margin:0}
+section{padding:120px 0}
+
+/* aviso */
+.borrador{background:var(--cobre);color:#1b1205;font:600 13px/1.4 var(--sans);text-align:center;padding:8px var(--gut)}
+
+/* barra */
+header.nav{position:sticky;top:0;z-index:30;background:rgba(14,34,25,.94);backdrop-filter:blur(10px);color:#edf1e8;border-bottom:1px solid rgba(255,255,255,.06)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;white-space:nowrap}
+.marca svg{width:34px;height:34px;flex:none}
+.marca b{display:block;font:600 16px/1.1 var(--sans);letter-spacing:.01em}
+.marca small{display:block;font:500 10.5px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--brote);margin-top:3px}
+.menu{display:flex;gap:26px;margin-left:auto;font-size:14.5px}
+.menu a{text-decoration:none;opacity:.8;position:relative;padding:6px 0}
+.menu a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--brote);transition:right .25s}
+.menu a:hover{opacity:1} .menu a:hover::after{right:0}
+.idioma{display:flex;border:1px solid rgba(255,255,255,.25);border-radius:999px;overflow:hidden;flex:none}
+.idioma button{background:none;border:0;color:#edf1e8;font:600 12.5px/1 var(--sans);padding:9px 12px;cursor:pointer;transition:background .2s}
+.idioma button:hover{background:rgba(255,255,255,.08)}
+.idioma button[aria-pressed="true"]{background:var(--brote);color:var(--noche)}
+.idioma button:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--brote);outline-offset:2px}
+.nav .btn{padding:11px 16px;font-size:13.5px}
+
+/* botones */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 22px;border-radius:4px;font:600 15px/1 var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)} .btn:active{transform:translateY(0)}
+.btn svg{width:16px;height:16px;transition:transform .2s} .btn:hover svg{transform:translateX(3px)}
+.btn.lleno{background:var(--brote);color:var(--noche)} .btn.lleno:hover{background:#c6e0b0}
+.btn.linea{border-color:rgba(237,241,232,.45);color:#edf1e8} .btn.linea:hover{border-color:#edf1e8;background:rgba(255,255,255,.06)}
+
+/* portada */
+.hero{position:relative;color:#f2f5ee;min-height:min(calc(100svh - 108px),900px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;padding:0}
+.hero .foto{position:absolute;inset:0;background:url(img/conguillio.jpg) center 40%/cover no-repeat;transform:scale(1.04);animation:entra 1.6s ease-out forwards}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,34,25,.55) 0%,rgba(14,34,25,.25) 35%,rgba(14,34,25,.88) 78%,#0e2219 100%)}
+@keyframes entra{to{transform:scale(1)}}
+.hero .wrap{position:relative;z-index:2;padding-top:140px;padding-bottom:56px;width:100%}
+.hero .eti{color:var(--brote)}
+.hero h1{font:300 clamp(42px,6.2vw,86px)/1.02 var(--serif);margin:0 0 26px;letter-spacing:-.025em;max-width:15ch}
+.hero h1 em{font-style:italic;font-weight:400;color:var(--brote)}
+html[lang="ja"] .hero h1{font-size:clamp(30px,4.4vw,58px);line-height:1.35;letter-spacing:0;font-weight:500;max-width:17em;word-break:keep-all;overflow-wrap:anywhere}
+html[lang="ja"] .hero h1 em{font-style:normal}
+.hero .lead{font-size:clamp(17px,1.5vw,20px);max-width:52ch;color:#d5ded2;margin:0 0 36px}
+.botones{display:flex;flex-wrap:wrap;gap:12px}
+.mercados{position:relative;z-index:2;border-top:1px solid rgba(255,255,255,.14);background:rgba(14,34,25,.55);backdrop-filter:blur(6px)}
+.mercados .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 34px;padding-top:20px;padding-bottom:20px}
+.mercados span{font:500 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#9fb39c}
+html[lang="ja"] .mercados span{letter-spacing:.06em}
+.mercados ul{display:flex;flex-wrap:wrap;gap:10px 28px;list-style:none;margin:0;padding:0;font:500 15px/1 var(--serif);color:#eef2ea}
+
+/* cifras */
+.cifras{padding:0;background:var(--blanco);border-bottom:1px solid var(--linea)}
+.cifras .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.cifra{padding:44px 28px 40px;border-left:1px solid var(--linea)}
+.cifra:first-child{border-left:0;padding-left:0}
+.cifra b{display:block;font:300 clamp(40px,4.2vw,58px)/1 var(--serif);color:var(--bosque);letter-spacing:-.02em}
+.cifra b sup{font-size:.45em;vertical-align:top;margin-left:2px;color:var(--musgo)}
+.cifra span{display:block;margin-top:12px;color:var(--suave);font-size:14.5px;line-height:1.45;max-width:22ch}
+
+/* quiénes somos */
+.somos .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:72px;align-items:center}
+.somos figure{margin:0;position:relative}
+.somos figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.sello{position:absolute;right:-22px;bottom:34px;background:var(--noche);color:#eef2ea;padding:22px 24px;max-width:230px;font-size:14px;line-height:1.5;box-shadow:0 18px 40px -18px rgba(0,0,0,.45)}
+.sello b{display:block;font:400 34px/1 var(--serif);color:var(--brote);margin-bottom:8px}
+.somos p.grande{font:400 clamp(20px,1.9vw,25px)/1.5 var(--serif);margin:0 0 22px;color:var(--tinta)}
+html[lang="ja"] .somos p.grande{font-size:clamp(17px,1.6vw,21px);line-height:1.85}
+.somos p{color:var(--suave)}
+
+/* servicios */
+.servicios{background:var(--blanco)}
+.cabeza{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:64px}
+.serv-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--linea)}
+.serv{padding:40px 36px 44px 0;border-right:1px solid var(--linea)}
+.serv + .serv{padding-left:36px}
+.serv:last-child{border-right:0}
+.serv svg{width:40px;height:40px;color:var(--musgo);margin-bottom:26px}
+.serv h3{font:500 22px/1.25 var(--serif);margin:0 0 12px}
+html[lang="ja"] .serv h3{font-size:19px;line-height:1.5}
+.serv p{margin:0 0 18px;color:var(--suave);font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;list-style:none;margin:0;padding:0}
+.tags li{font:500 12px/1 var(--sans);border:1px solid var(--linea);padding:7px 9px;border-radius:2px;color:var(--tinta)}
+.renovables{display:grid;grid-template-columns:1.1fr .9fr;margin-top:72px;background:var(--noche);color:#eef2ea;overflow:hidden}
+.renovables .img{position:relative;min-height:420px;overflow:hidden}
+.renovables .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.renovables:hover .img img{transform:scale(1.03)}
+.renovables .txt{padding:56px 52px}
+.renovables .eti{color:var(--brote)}
+.renovables h3{font:400 clamp(26px,2.6vw,34px)/1.2 var(--serif);margin:0 0 16px}
+html[lang="ja"] .renovables h3{font-size:clamp(21px,2vw,27px);line-height:1.5}
+.renovables p{color:#c4d0c1;margin:0 0 26px}
+.dato{display:flex;align-items:baseline;gap:14px;border-top:1px solid rgba(255,255,255,.14);padding-top:22px}
+.dato b{font:300 54px/1 var(--serif);color:var(--brote)}
+.dato span{font-size:14.5px;color:#c4d0c1;max-width:26ch}
+
+/* proceso */
+.proceso{position:relative;color:#eef2ea;background:var(--bosque);overflow:hidden}
+.proceso::before{content:"";position:absolute;inset:0;background:url(img/bosque-austral.jpg) center/cover;opacity:.18;filter:grayscale(.3)}
+.proceso .wrap{position:relative}
+.proceso .eti{color:var(--brote)} .proceso .intro{color:#c4d0c1}
+.pasos{display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px}
+.paso{padding:0 28px 0 0}
+.paso + .paso{padding-left:28px;border-left:1px solid rgba(255,255,255,.14)}
+.paso .n{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border:1px solid var(--brote);border-radius:50%;font:400 18px/1 var(--serif);color:var(--brote);margin-bottom:26px}
+.paso h3{font:500 19px/1.35 var(--sans);margin:0 0 10px}
+.paso p{margin:0;color:#c4d0c1;font-size:15.5px}
+
+/* proyectos */
+.proyectos .cabeza{margin-bottom:48px}
+.falta-aviso{display:inline-flex;align-items:center;gap:8px;font:600 12px/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#8a5f1f;background:#f6ead3;border:1px dashed var(--cobre);padding:8px 12px;border-radius:2px;margin-bottom:22px}
+.proy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.proy{background:var(--blanco);border:1px solid var(--linea);transition:transform .2s,box-shadow .2s}
+.proy:hover{transform:translateY(-2px);box-shadow:0 20px 40px -28px rgba(22,49,38,.5)}
+.proy .ph{aspect-ratio:16/10;border-bottom:1px dashed var(--cobre);background:repeating-linear-gradient(135deg,#efe9da 0 10px,#f4efe3 10px 20px);display:flex;align-items:center;justify-content:center;color:#8a5f1f;font:500 13px/1.4 var(--sans);text-align:center;padding:16px}
+.proy .cuerpo{padding:24px 24px 26px}
+.proy .tipo{font:600 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--musgo)}
+.proy h3{font:500 21px/1.3 var(--serif);margin:10px 0 18px}
+.proy dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:9px 16px;font-size:14px}
+.proy dt{color:var(--suave)} .proy dd{margin:0;text-align:right;color:var(--tinta);font-weight:500}
+.transp{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;margin-top:72px;padding-top:56px;border-top:1px solid var(--linea)}
+.transp h3{font:400 clamp(24px,2.4vw,30px)/1.25 var(--serif);margin:0}
+html[lang="ja"] .transp h3{font-size:clamp(20px,2vw,25px);line-height:1.55}
+.check{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:16px 32px}
+.check li{display:flex;gap:12px;font-size:15.5px;color:var(--suave)}
+.check li::before{content:"";flex:none;width:18px;height:18px;margin-top:4px;border-radius:50%;background:var(--brote) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%230e2219' stroke-width='2'/%3E%3C/svg%3E") center/12px no-repeat}
+
+/* estudios */
+.estudios-sec{background:var(--papel2)}
+.estudios-sec .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:center}
+.estudios-sec figure{margin:0}
+.estudios-sec figure img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.lista{list-style:none;margin:28px 0 0;padding:0;counter-reset:e}
+.lista li{counter-increment:e;display:grid;grid-template-columns:44px 1fr;padding:16px 0;border-bottom:1px solid var(--linea);font-size:16px}
+.lista li::before{content:counter(e,decimal-leading-zero);font:400 15px/1.6 var(--serif);color:var(--cobre)}
+
+/* contacto */
+.contacto{background:var(--noche);color:#eef2ea}
+.contacto .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px}
+.contacto .eti{color:var(--brote)} .contacto .intro{color:#c4d0c1}
+.datos{margin-top:40px;border:1px dashed rgba(184,130,58,.75);padding:24px 26px}
+.datos p{margin:0 0 14px;font:600 11.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--cobre)}
+.datos div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px solid rgba(255,255,255,.1);font-size:15px}
+.datos span:first-child{color:#9fb39c}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-content:start}
+label{display:grid;gap:8px;font:500 13.5px/1.2 var(--sans);color:#c4d0c1}
+label.ancho{grid-column:1/-1}
+input,select,textarea{width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.18);border-radius:3px;color:#eef2ea;font:400 16px/1.4 var(--sans);padding:13px 14px}
+select option{color:#16201a}
+textarea{min-height:120px;resize:vertical}
+input:hover,select:hover,textarea:hover{border-color:rgba(255,255,255,.35)}
+form .btn{justify-self:start}
+.aviso-form{grid-column:1/-1;margin:0;font-size:14px;color:var(--brote);min-height:1.4em}
+
+footer{background:#091811;color:#8fa08c;font-size:13.5px;padding:40px 0 34px}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:18px 40px;align-items:start}
+footer .marca{color:#dfe6da}
+footer nav{display:flex;flex-wrap:wrap;gap:22px}
+footer nav a{text-decoration:none} footer nav a:hover{color:#eef2ea}
+.creditos{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.08);padding-top:18px;margin:0;font-size:12px;line-height:1.6;color:#6f8070}
+
+@media (max-width:1000px){
+  .menu{display:none}
+  .idioma{margin-left:auto}
+  .cifras .wrap{grid-template-columns:1fr 1fr}
+  .cifra:nth-child(3){border-left:0;padding-left:0}
+  .cifra{border-top:1px solid var(--linea)}
+  .cifra:nth-child(-n+2){border-top:0}
+  .somos .wrap,.cabeza,.renovables,.transp,.estudios-sec .wrap,.contacto .wrap{grid-template-columns:1fr;gap:40px}
+  .sello{right:16px}
+  .serv-grid{grid-template-columns:1fr}
+  .serv,.serv + .serv{padding:36px 0;border-right:0;border-bottom:1px solid var(--linea)}
+  .renovables .img{min-height:280px}
+  .renovables .txt{padding:40px 28px}
+  .pasos{grid-template-columns:1fr 1fr;gap:40px 0}
+  .paso:nth-child(3){padding-left:0;border-left:0}
+  .proy-grid{grid-template-columns:1fr}
+  .estudios-sec figure img{aspect-ratio:16/10}
+  section{padding:84px 0}
+}
+@media (max-width:560px){
+  .nav .wrap{gap:12px} .marca b,.marca small{display:none} .nav .btn{display:none}
+  .hero .wrap{padding-top:90px}
+  .cifras .wrap{grid-template-columns:1fr}
+  .cifra,.cifra:nth-child(n){border-left:0;padding-left:0;border-top:1px solid var(--linea)}
+  .cifra:first-child{border-top:0}
+  .pasos{grid-template-columns:1fr}
+  .paso,.paso + .paso{padding:0;border-left:0}
+  .check{grid-template-columns:1fr}
+  form{grid-template-columns:1fr}
+  footer .wrap{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="borrador" data-i="borrador">Propuesta de diseño preparada por SENTRY-CODE · los recuadros punteados se completan con datos reales de la empresa</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Allianz Zero Emissions">
+      <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="19" stroke="#b4d39a" stroke-width="1.3"/><path d="M20 31V12M20 17l-6-4.5M20 22l6-4.5M20 26l-4.5-3M20 12l-3.5-3.5M20 12l3.5-3.5" stroke="#b4d39a" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span><b>Allianz Zero Emissions</b><small data-i="marca_sub">Chile · Carbono</small></span>
+    </a>
+    <nav class="menu" aria-label="Secciones">
+      <a href="#nosotros" data-i="m0">Nosotros</a>
+      <a href="#servicios" data-i="m1">Servicios</a>
+      <a href="#proceso" data-i="m2">Cómo trabajamos</a>
+      <a href="#proyectos" data-i="m3">Proyectos</a>
+    </nav>
+    <div class="idioma" role="group" aria-label="Idioma / Language / 言語">
+      <button type="button" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ja" aria-pressed="false" lang="ja">日本語</button>
+    </div>
+    <a class="btn lleno" href="#contacto" data-i="nav_cta">Contacto</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="foto" role="img" aria-label="Bosque de araucarias en el Parque Nacional Conguillío, Chile"></div>
+  <div class="wrap">
+    <p class="eti" data-i="desde">Chile · desde 2008</p>
+    <h1 data-i="h1">Bonos de carbono chilenos para <em>compradores de todo el mundo</em></h1>
+    <p class="lead" data-i="lead">Intermediamos certificados de reducción de emisiones de CO₂ y desarrollamos el proyecto de carbono completo: diseño, validación, monitoreo, verificación y financiamiento.</p>
+    <div class="botones">
+      <a class="btn lleno" href="#contacto"><span data-i="cta1">Conversemos su proyecto</span><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      <a class="btn linea" href="#servicios" data-i="cta2">Ver servicios</a>
+    </div>
+  </div>
+  <div class="mercados">
+    <div class="wrap">
+      <span data-i="merc">Mercados y certificados</span>
+      <ul><li>EUAs</li><li>CERs</li><li>ERUs</li><li>VERs</li><li>Gold Standard VER</li><li>REDD+</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="cifras" aria-label="Cifras">
+  <div class="wrap">
+    <div class="cifra"><b>2008</b><span data-i="c1">año de fundación en Chile</span></div>
+    <div class="cifra"><b>4</b><span data-i="c2">líneas de servicio, del proyecto a la venta</span></div>
+    <div class="cifra"><b>6</b><span data-i="c3">tipos de certificados, regulados y voluntarios</span></div>
+    <div class="cifra"><b>40<sup>%</sup></b><span data-i="c4">menos en estudios con subsidios de Corfo, como máximo</span></div>
+  </div>
+</section>
+
+<section class="somos" id="nosotros">
+  <div class="wrap">
+    <figure>
+      <img src="img/araucarias.jpg" alt="Bosque de araucarias en el sur de Chile" loading="lazy" width="1400" height="933">
+      <figcaption class="sello"><b data-i="kioto">Kioto</b><span data-i="sello">Intermediamos bonos chilenos en el primer período de cumplimiento del Protocolo.</span></figcaption>
+    </figure>
+    <div>
+      <p class="eti" data-i="n_eti">Nosotros</p>
+      <h2 data-i="n_h2">Más de una década conectando proyectos chilenos con el mercado internacional</h2>
+      <p class="grande" data-i="n_p1">Allianz Zero Emissions S.A. se fundó en 2008 para intermediar reducciones de emisiones de CO₂. En el primer período de cumplimiento del Protocolo de Kioto llevamos bonos de carbono chilenos a fondos de inversión, principalmente europeos.</p>
+      <p data-i="n_p2">Hoy acompañamos a dueños y desarrolladores de proyectos en todo el camino: desde la idea y el documento de diseño hasta la verificación, el financiamiento y la venta de los certificados.</p>
+    </div>
+  </div>
+</section>
+
+<section class="servicios" id="servicios">
+  <div class="wrap">
+    <div class="cabeza">
+      <div>
+        <p class="eti" data-i="s_eti">Servicios</p>
+        <h2 data-i="s_h2">Del proyecto al certificado vendido</h2>
+      </div>
+      <p class="intro" data-i="s_intro">Trabajamos con dueños y desarrolladores de proyectos, y con compradores de certificados en los mercados regulados y voluntarios.</p>
+    </div>
+    <div class="serv-grid">
+      <article class="serv">
+        <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M6 26h11l4-4h13M34 22l-4-4M34 22l-4 4M34 14H23l-4 4H6M6 18l4-4M6 18l4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+        <h3 data-i="s1_h">Bróker de bonos de carbono</h3>
+        <p data-i="s1_p">Intermediamos la venta y compra de certificados de reducción de CO₂, en el mercado regulado y en el voluntario.</p>
+        <ul class="tags"><li>EUAs</li><li>CERs</li><li>ERUs</li><li>VERs</li><li>GS VER</li><li>REDD+</li></ul>
+      </article>
+      <article class="serv">
+        <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="9" y="5" width="22" height="30" rx="1" stroke="currentColor" stroke-width="1.5"/><path d="M14 13h12M14 18h12M14 23h7M22 29l3 3 6-7" stroke="currentColor" stroke-width="1.5"/></svg>
+        <h3 data-i="s2_h">Construcción del proyecto de carbono</h3>
+        <p data-i="s2_p">Preparamos el documento de diseño del proyecto (PDD), lo acompañamos en la validación, el monitoreo y la verificación, y lo asesoramos en la elección de la Entidad Operacional Designada (DOE).</p>
+        <ul class="tags"><li>PIN</li><li>PDD</li><li data-i="t1">Validación</li><li data-i="t2">Monitoreo</li><li data-i="t3">Verificación</li></ul>
+      </article>
+      <article class="serv">
+        <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M6 32h28M10 32V20M17 32V14M24 32V18M31 32V9" stroke="currentColor" stroke-width="1.5"/><path d="M8 15l8-6 7 4 10-7" stroke="currentColor" stroke-width="1.5"/></svg>
+        <h3 data-i="s3_h">Financiamiento del proyecto</h3>
+        <p data-i="s3_p">Podemos financiar su proyecto de carbono desde la construcción del PDD hasta la venta de los certificados. En ese caso, los certificados futuros son la garantía del financiamiento.</p>
+      </article>
+    </div>
+
+    <div class="renovables">
+      <div class="img"><img src="img/cerro-dominador.jpg" alt="Planta termosolar Cerro Dominador en el desierto de Atacama" loading="lazy" width="1600" height="1067"></div>
+      <div class="txt">
+        <p class="eti" data-i="r_eti">Energías renovables</p>
+        <h3 data-i="r_h">Estudios de preinversión para proyectos de energía renovable no convencional</h3>
+        <p data-i="r_p">Hacemos los estudios necesarios para llevar adelante el proyecto y tramitamos hasta la adjudicación los subsidios de Corfo u otros organismos nacionales e internacionales.</p>
+        <div class="dato"><b>40%</b><span data-i="r_dato">es lo que puede bajar el costo real de los estudios con esos subsidios, como máximo</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="proceso" id="proceso">
+  <div class="wrap">
+    <div class="cabeza" style="margin-bottom:0">
+      <div>
+        <p class="eti" data-i="p_eti">Cómo trabajamos</p>
+        <h2 data-i="p_h2">Cuatro etapas, un solo equipo</h2>
+      </div>
+      <p class="intro" data-i="p_intro">Acompañamos el proyecto de punta a punta, para que el dueño no tenga que coordinar a varios proveedores.</p>
+    </div>
+    <div class="pasos">
+      <div class="paso"><span class="n">1</span><h3 data-i="p1_h">Idea del proyecto</h3><p data-i="p1_p">Perfil del proyecto (PIN) y evaluación de su potencial de reducción o captura de CO₂.</p></div>
+      <div class="paso"><span class="n">2</span><h3 data-i="p2_h">Diseño y validación</h3><p data-i="p2_p">Documento de diseño (PDD) y apoyo en la validación con la DOE.</p></div>
+      <div class="paso"><span class="n">3</span><h3 data-i="p3_h">Monitoreo y verificación</h3><p data-i="p3_p">Reportes de monitoreo y apoyo en la verificación de las reducciones.</p></div>
+      <div class="paso"><span class="n">4</span><h3 data-i="p4_h">Venta de certificados</h3><p data-i="p4_p">Intermediación con compradores en los mercados del carbono.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="proyectos" id="proyectos">
+  <div class="wrap">
+    <div class="cabeza">
+      <div>
+        <p class="eti" data-i="y_eti">Proyectos</p>
+        <h2 data-i="y_h2">Proyectos y certificados disponibles</h2>
+      </div>
+      <div>
+        <span class="falta-aviso" data-i="y_falta">Por completar con los proyectos reales</span>
+        <p class="intro" data-i="y_intro">Cada proyecto se presenta con los datos que un comprador revisa antes de comprar, para que pueda comprobarlos en el registro.</p>
+      </div>
+    </div>
+    <div class="proy-grid" id="proy-grid"></div>
+
+    <div class="transp">
+      <h3 data-i="x_h">Lo que un comprador internacional necesita ver</h3>
+      <ul class="check">
+        <li data-i="x1">Estándar y registro donde está inscrito el proyecto, con su número de identificación</li>
+        <li data-i="x2">Metodología usada y entidad que validó y verificó</li>
+        <li data-i="x3">Años de emisión (vintage) y toneladas disponibles</li>
+        <li data-i="x4">Informes de validación, monitoreo y verificación</li>
+        <li data-i="x5">Ubicación y fotos reales del proyecto</li>
+        <li data-i="x6">Un contacto directo que responda en inglés</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<template id="tpl-proy">
+  <article class="proy">
+    <div class="ph" data-i="ph">Foto del proyecto</div>
+    <div class="cuerpo">
+      <span class="tipo" data-i="y_tipo">Tipo de proyecto · Región</span>
+      <h3 data-i="y_n1">Nombre del proyecto</h3>
+      <dl>
+        <dt data-i="f1">Estándar</dt><dd>—</dd>
+        <dt data-i="f2">ID en el registro</dt><dd>—</dd>
+        <dt data-i="f3">Metodología</dt><dd>—</dd>
+        <dt data-i="f4">Verificador</dt><dd>—</dd>
+        <dt data-i="f5">Año de emisión</dt><dd>—</dd>
+        <dt data-i="f6">Disponible (tCO₂e)</dt><dd>—</dd>
+      </dl>
+    </div>
+  </article>
+</template>
+
+<section class="estudios-sec" id="estudios">
+  <div class="wrap">
+    <figure><img src="img/eolico-taltal.jpg" alt="Aerogenerador del parque eólico de Taltal, Chile" loading="lazy" width="1200" height="799"></figure>
+    <div>
+      <p class="eti" data-i="e_eti">Estudios e informes</p>
+      <h2 data-i="e_h2">Información para decidir con datos</h2>
+      <p class="intro" data-i="e_intro">Además de los proyectos, preparamos estudios e informes del mercado del carbono y de recursos naturales.</p>
+      <ul class="lista">
+        <li data-i="e1">Mercado del carbono: actores, precios y volúmenes transados</li>
+        <li data-i="e2">Informes de transacciones de certificados de CO₂</li>
+        <li data-i="e3">Exigencias y diferencias entre los estándares que emiten certificados</li>
+        <li data-i="e4">Potencial de captura de CO₂ en predios de bosque nativo chileno, por especie</li>
+        <li data-i="e5">Planes de reforestación y captura de CO₂</li>
+        <li data-i="e6">Mercado de agua dulce: principales compradores y certificaciones internacionales</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <div class="wrap">
+    <div>
+      <p class="eti" data-i="k_eti">Contacto</p>
+      <h2 data-i="k_h2">¿Tiene un proyecto o busca certificados?</h2>
+      <p class="intro" data-i="k_p">Cuéntenos qué necesita y le respondemos con una propuesta. Atendemos en español e inglés.</p>
+      <div class="datos">
+        <p data-i="k_falta">Por completar · datos de contacto</p>
+        <div><span data-i="k1">Persona de contacto</span><span>—</span></div>
+        <div><span data-i="k2">Correo</span><span>—</span></div>
+        <div><span>WhatsApp</span><span>—</span></div>
+        <div><span data-i="k3">Oficina</span><span>—</span></div>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <label><span data-i="l1">Nombre</span><input name="nombre" autocomplete="name" required></label>
+      <label><span data-i="l2">Empresa</span><input name="empresa" autocomplete="organization"></label>
+      <label><span data-i="l3">Correo</span><input name="correo" type="email" autocomplete="email" required></label>
+      <label><span data-i="l4">País</span><input name="pais" autocomplete="country-name"></label>
+      <label class="ancho"><span data-i="l5">Me interesa</span>
+        <select name="interes">
+          <option data-i="o1">Comprar certificados</option>
+          <option data-i="o2">Vender los certificados de mi proyecto</option>
+          <option data-i="o3">Desarrollar un proyecto de carbono</option>
+          <option data-i="o4">Estudios para energías renovables</option>
+        </select>
+      </label>
+      <label class="ancho"><span data-i="l6">Mensaje</span><textarea name="mensaje"></textarea></label>
+      <button class="btn lleno" type="submit"><span data-i="enviar">Enviar consulta</span><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      <p class="aviso-form" id="aviso" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="marca" href="#inicio">
+      <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="19" stroke="#b4d39a" stroke-width="1.3"/><path d="M20 31V12M20 17l-6-4.5M20 22l6-4.5M20 26l-4.5-3M20 12l-3.5-3.5M20 12l3.5-3.5" stroke="#b4d39a" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span><b>Allianz Zero Emissions S.A.</b><small data-i="pie">Bonos de carbono · Chile</small></span>
+    </a>
+    <nav aria-label="Pie">
+      <a href="#servicios" data-i="m1">Servicios</a>
+      <a href="#proyectos" data-i="m3">Proyectos</a>
+      <a href="#estudios" data-i="m4">Estudios</a>
+      <a href="#contacto" data-i="nav_cta">Contacto</a>
+    </nav>
+    <p class="creditos"><span data-i="fotos">Fotos vía Wikimedia Commons:</span> Delahimalaya-alosandes (CC BY-SA 4.0) · Jason Hollinger (CC BY 2.0) · Prensa Presidencial, Gobierno de Chile (CC BY 3.0 CL) · Manuel Cañón P. (CC BY-SA 3.0) · Chris Hunkeler (CC BY-SA 2.0)</p>
+  </div>
+</footer>
+
+<script>
+const grid = document.getElementById('proy-grid'), tpl = document.getElementById('tpl-proy');
+for (let i = 0; i < 3; i++) grid.appendChild(tpl.content.cloneNode(true));
+
+const T = {
+ en: {
+  borrador:"Design proposal prepared by SENTRY-CODE · the dashed boxes will be filled in with the company's real data",
+  marca_sub:"Chile · Carbon", m0:"About", m1:"Services", m2:"How we work", m3:"Projects", m4:"Studies", nav_cta:"Contact",
+  desde:"Chile · since 2008",
+  h1:"Chilean carbon credits for <em>buyers around the world</em>",
+  lead:"We broker certified CO₂ emission reductions and develop the complete carbon project: design, validation, monitoring, verification and financing.",
+  cta1:"Discuss your project", cta2:"See services", merc:"Markets and credits",
+  c1:"year founded in Chile", c2:"service lines, from project to sale", c3:"credit types, compliance and voluntary", c4:"lower study costs with Corfo subsidies, at most",
+  kioto:"Kyoto", sello:"We brokered Chilean credits during the first commitment period of the Protocol.",
+  n_eti:"About us", n_h2:"More than a decade connecting Chilean projects with the international market",
+  n_p1:"Allianz Zero Emissions S.A. was founded in 2008 to broker CO₂ emission reductions. During the first commitment period of the Kyoto Protocol we placed Chilean carbon credits with investment funds, mainly European.",
+  n_p2:"Today we support project owners and developers along the whole path: from the idea and the design document to verification, financing and the sale of the credits.",
+  s_eti:"Services", s_h2:"From project to sold certificate",
+  s_intro:"We work with project owners and developers, and with certificate buyers in both compliance and voluntary markets.",
+  s1_h:"Carbon credit brokerage", s1_p:"We broker the sale and purchase of CO₂ reduction certificates, in the compliance market and the voluntary market.",
+  s2_h:"Carbon project development", s2_p:"We prepare the Project Design Document (PDD), support validation, monitoring and verification, and advise on the choice of the Designated Operational Entity (DOE).",
+  t1:"Validation", t2:"Monitoring", t3:"Verification",
+  s3_h:"Project financing", s3_p:"We can finance your carbon project from the PDD stage through to the sale of the certificates. In that case, the future certificates serve as collateral for the financing.",
+  r_eti:"Renewable energy", r_h:"Pre-investment studies for non-conventional renewable energy projects",
+  r_p:"We carry out the studies needed to move the project forward and manage subsidy applications with Corfo and other national and international agencies, through to award.",
+  r_dato:"is how much those subsidies can lower the real cost of the studies, at most",
+  p_eti:"How we work", p_h2:"Four stages, one team",
+  p_intro:"We stay with the project from start to finish, so the owner does not have to coordinate several providers.",
+  p1_h:"Project idea", p1_p:"Project Idea Note (PIN) and assessment of its CO₂ reduction or capture potential.",
+  p2_h:"Design and validation", p2_p:"Project Design Document (PDD) and support during validation with the DOE.",
+  p3_h:"Monitoring and verification", p3_p:"Monitoring reports and support during verification of the reductions.",
+  p4_h:"Certificate sale", p4_p:"Brokerage with buyers in the carbon markets.",
+  y_eti:"Projects", y_h2:"Available projects and credits", y_falta:"To be completed with the real projects",
+  y_intro:"Each project is presented with the data a buyer checks before purchasing, so it can be verified in the registry.",
+  ph:"Project photo", y_tipo:"Project type · Region", y_n1:"Project name",
+  f1:"Standard", f2:"Registry ID", f3:"Methodology", f4:"Verifier", f5:"Vintage", f6:"Available (tCO₂e)",
+  x_h:"What an international buyer needs to see",
+  x1:"The standard and registry where the project is listed, with its ID number", x2:"The methodology used and the body that validated and verified it",
+  x3:"Vintages and available tonnes", x4:"Validation, monitoring and verification reports", x5:"Location and real photos of the project", x6:"A direct contact who replies in English",
+  e_eti:"Studies and reports", e_h2:"Information to decide with data",
+  e_intro:"Besides projects, we prepare studies and reports on the carbon market and natural resources.",
+  e1:"Carbon market: players, prices and traded volumes", e2:"CO₂ certificate transaction reports",
+  e3:"Requirements and differences between the standards that issue certificates",
+  e4:"CO₂ capture potential of Chilean native forest land, by species", e5:"Reforestation and CO₂ capture plans",
+  e6:"Freshwater market: main buyers and international certifications",
+  k_eti:"Contact", k_h2:"Do you have a project, or are you looking for credits?",
+  k_p:"Tell us what you need and we will reply with a proposal. We work in Spanish and English.",
+  k_falta:"To be completed · contact details", k1:"Contact person", k2:"Email", k3:"Office",
+  l1:"Name", l2:"Company", l3:"Email", l4:"Country", l5:"I am interested in", l6:"Message",
+  o1:"Buying credits", o2:"Selling my project's credits", o3:"Developing a carbon project", o4:"Renewable energy studies",
+  enviar:"Send enquiry", pie:"Carbon credits · Chile", fotos:"Photos via Wikimedia Commons:",
+  aviso_ok:"Thank you. In this proposal the form does not send yet; on the live site your enquiry will reach the company's email.",
+  aviso_err:"Please enter your name and a valid email."
+ },
+ ja: {
+  borrador:"SENTRY-CODE によるデザイン提案です · 点線の枠には会社の実際の情報が入ります",
+  marca_sub:"チリ · カーボン", m0:"会社概要", m1:"サービス", m2:"進め方", m3:"プロジェクト", m4:"調査", nav_cta:"お問い合わせ",
+  desde:"チリ · 2008年創業",
+  h1:"チリの<wbr>カーボンクレジットを<wbr><em>世界の<wbr>購入者へ</em>",
+  lead:"CO₂排出削減量の認証クレジットの仲介と、炭素プロジェクトの設計・有効化審査・モニタリング・検証・資金調達までを一貫して行います。",
+  cta1:"プロジェクトのご相談", cta2:"サービスを見る", merc:"市場とクレジット",
+  c1:"チリで創業した年", c2:"プロジェクトから売却までのサービス", c3:"規制市場とボランタリー市場のクレジットの種類", c4:"Corfoの補助金による調査費用の削減（最大）",
+  kioto:"京都", sello:"京都議定書の第一約束期間に、チリのクレジットを仲介しました。",
+  n_eti:"会社概要", n_h2:"10年以上にわたり、チリのプロジェクトと国際市場をつないできました",
+  n_p1:"Allianz Zero Emissions S.A.は、CO₂排出削減量の仲介を目的として2008年に設立されました。京都議定書の第一約束期間には、チリのカーボンクレジットを主に欧州の投資ファンドへ仲介しました。",
+  n_p2:"現在は、構想とプロジェクト設計書の作成から、検証、資金調達、クレジットの売却まで、プロジェクトの所有者・開発者に伴走しています。",
+  s_eti:"サービス", s_h2:"プロジェクトから、クレジットの売却まで",
+  s_intro:"プロジェクトの所有者・開発者、そして規制市場とボランタリー市場のクレジット購入者と取引しています。",
+  s1_h:"カーボンクレジット仲介", s1_p:"規制市場とボランタリー市場の両方で、CO₂削減クレジットの売買を仲介します。",
+  s2_h:"炭素プロジェクトの組成", s2_p:"プロジェクト設計書（PDD）を作成し、有効化審査・モニタリング・検証を支援するとともに、指定運営組織（DOE）の選定について助言します。",
+  t1:"有効化審査", t2:"モニタリング", t3:"検証",
+  s3_h:"プロジェクトファイナンス", s3_p:"PDDの作成からクレジットの売却まで、炭素プロジェクトに資金を提供できます。その場合、将来発行されるクレジットが融資の担保となります。",
+  r_eti:"再生可能エネルギー", r_h:"非在来型再生可能エネルギー事業の投資前調査",
+  r_p:"事業を進めるために必要な調査を行い、チリ産業振興公社（Corfo）や国内外の機関の補助金を、採択まで申請代行します。",
+  r_dato:"これらの補助金により、調査の実質費用を最大でこれだけ削減できます",
+  p_eti:"進め方", p_h2:"4つの段階を、ひとつのチームで",
+  p_intro:"最初から最後までプロジェクトに伴走するため、所有者が複数の業者を調整する必要はありません。",
+  p1_h:"プロジェクト構想", p1_p:"プロジェクト概要書（PIN）の作成と、CO₂削減・吸収ポテンシャルの評価。",
+  p2_h:"設計と有効化審査", p2_p:"プロジェクト設計書（PDD）の作成と、DOEによる有効化審査の支援。",
+  p3_h:"モニタリングと検証", p3_p:"モニタリング報告書の作成と、削減量の検証の支援。",
+  p4_h:"クレジットの売却", p4_p:"炭素市場の購入者との取引を仲介します。",
+  y_eti:"プロジェクト", y_h2:"取り扱い中のプロジェクトとクレジット", y_falta:"実際のプロジェクトを記入予定",
+  y_intro:"各プロジェクトは、購入者が購入前に確認する情報とともに掲載し、登録簿で照合できるようにします。",
+  ph:"プロジェクトの写真", y_tipo:"プロジェクトの種類 · 地域", y_n1:"プロジェクト名",
+  f1:"基準", f2:"登録簿ID", f3:"方法論", f4:"検証機関", f5:"ヴィンテージ", f6:"提供可能量（tCO₂e）",
+  x_h:"海外の購入者が確認したい情報",
+  x1:"プロジェクトが登録されている基準と登録簿、およびそのID番号", x2:"使用した方法論と、有効化審査・検証を行った機関",
+  x3:"ヴィンテージと提供可能なトン数", x4:"有効化審査・モニタリング・検証の報告書", x5:"プロジェクトの所在地と実際の写真", x6:"英語で返答できる直接の窓口",
+  e_eti:"調査とレポート", e_h2:"データに基づく判断のための情報",
+  e_intro:"プロジェクトに加え、炭素市場と天然資源に関する調査・レポートを作成しています。",
+  e1:"炭素市場：参加者、価格、取引量", e2:"CO₂クレジットの取引レポート",
+  e3:"クレジットを発行する各基準の要件と違い",
+  e4:"チリ在来林の土地における樹種別のCO₂吸収ポテンシャル", e5:"再植林とCO₂吸収の計画",
+  e6:"淡水市場：主な購入者と国際認証",
+  k_eti:"お問い合わせ", k_h2:"プロジェクトをお持ちの方、クレジットをお探しの方へ",
+  k_p:"ご要望をお聞かせください。ご提案をお送りします。スペイン語と英語で対応しています。",
+  k_falta:"記入予定 · 連絡先", k1:"担当者", k2:"メール", k3:"オフィス",
+  l1:"お名前", l2:"会社名", l3:"メールアドレス", l4:"国", l5:"ご関心のある内容", l6:"メッセージ",
+  o1:"クレジットの購入", o2:"自社プロジェクトのクレジット売却", o3:"炭素プロジェクトの組成", o4:"再生可能エネルギーの調査",
+  enviar:"送信する", pie:"カーボンクレジット · チリ", fotos:"写真（Wikimedia Commons）：",
+  aviso_ok:"ありがとうございます。この提案版ではフォームはまだ送信されません。公開版では会社のメールに届きます。",
+  aviso_err:"お名前と正しいメールアドレスを入力してください。"
+ }
+};
+const ES = {};
+document.querySelectorAll('[data-i]').forEach(el => { if(!(el.dataset.i in ES)) ES[el.dataset.i] = el.innerHTML; });
+ES.aviso_ok = "Gracias. En esta propuesta el formulario todavía no envía; en la página real la consulta llegará al correo de la empresa.";
+ES.aviso_err = "Escriba su nombre y un correo válido.";
+T.es = ES;
+const TIT = { es:"Allianz Zero Emissions · Bonos de carbono desde Chile", en:"Allianz Zero Emissions · Carbon credits from Chile", ja:"Allianz Zero Emissions · チリのカーボンクレジット" };
+let actual = 'es';
+function poner(lang){
+  actual = T[lang] ? lang : 'es';
+  const d = T[actual];
+  document.querySelectorAll('[data-i]').forEach(el => { const v = d[el.dataset.i]; if(v) el.innerHTML = v; });
+  document.documentElement.lang = actual;
+  document.title = TIT[actual];
+  document.querySelectorAll('.idioma button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === actual));
+  document.getElementById('aviso').textContent = '';
+  try{ localStorage.setItem('idioma', actual); }catch(e){}
+}
+document.querySelectorAll('.idioma button').forEach(b => b.addEventListener('click', () => poner(b.dataset.lang)));
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, ok = f.nombre.value.trim() && /\S+@\S+\.\S+/.test(f.correo.value);
+  document.getElementById('aviso').textContent = T[actual][ok ? 'aviso_ok' : 'aviso_err'];
+});
+let inicial = 'es';
+try{ inicial = localStorage.getItem('idioma') || (navigator.language||'es').slice(0,2); }catch(e){}
+const h = location.hash.slice(1); if(T[h]) inicial = h;
+poner(inicial);
+</script>
+</body>
+</html>
