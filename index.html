@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Allianz Zero Emissions · Bonos de carbono desde Chile</title>
-<meta name="description" content="Intermediación de bonos de carbono y desarrollo de proyectos de reducción de emisiones desde Chile, desde 2008.">
+<meta name="description" content="Intermediación de bonos de carbono bajo el Acuerdo de París y en el mercado voluntario, y desarrollo de proyectos de reducción de emisiones desde Chile, desde 2008.">
 <meta name="theme-color" content="#0e2219">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -95,7 +95,7 @@ html[lang="ja"] .mercados span{letter-spacing:.06em}
 .somos figure{margin:0;position:relative}
 .somos figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
 .sello{position:absolute;right:-22px;bottom:34px;background:var(--noche);color:#eef2ea;padding:22px 24px;max-width:230px;font-size:14px;line-height:1.5;box-shadow:0 18px 40px -18px rgba(0,0,0,.45)}
-.sello b{display:block;font:400 34px/1 var(--serif);color:var(--brote);margin-bottom:8px}
+.sello b{display:block;font:400 30px/1 var(--serif);color:var(--brote);margin-bottom:8px}
 .somos p.grande{font:400 clamp(20px,1.9vw,25px)/1.5 var(--serif);margin:0 0 22px;color:var(--tinta)}
 html[lang="ja"] .somos p.grande{font-size:clamp(17px,1.6vw,21px);line-height:1.85}
 .somos p{color:var(--suave)}
@@ -191,7 +191,25 @@ footer nav{display:flex;flex-wrap:wrap;gap:22px}
 footer nav a{text-decoration:none} footer nav a:hover{color:#eef2ea}
 .creditos{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.08);padding-top:18px;margin:0;font-size:12px;line-height:1.6;color:#6f8070}
 
+.paris{background:var(--papel2)}
+.rutas{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ruta{background:var(--blanco);padding:36px 32px 34px;border-top:3px solid var(--musgo)}
+.ruta .art{display:block;font:300 54px/1 var(--serif);color:var(--bosque);letter-spacing:-.02em;margin-bottom:18px}
+.ruta .art small{font:500 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--musgo);margin-right:8px;vertical-align:middle}
+.ruta [data-i="a3_art"]{font-size:.72em}
+html[lang="ja"] .ruta [data-i="a3_art"]{font-size:.6em}
+.ruta h3{font:500 21px/1.3 var(--serif);margin:0 0 12px}
+html[lang="ja"] .ruta h3{font-size:19px;line-height:1.5}
+.ruta p{color:var(--suave);font-size:15.5px;margin:0 0 20px}
+.chile{margin-top:24px;background:var(--noche);color:#eef2ea;display:grid;grid-template-columns:200px 1fr;gap:44px;padding:44px}
+.chile h3{font:400 28px/1.15 var(--serif);margin:0;color:var(--brote)}
+.chile ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.chile li b{display:block;font:600 14px/1.35 var(--sans);color:#fff;margin-bottom:8px}
+.chile li span{display:block;font-size:14.5px;line-height:1.6;color:#c4d0c1}
 @media (max-width:1000px){
+  .rutas{grid-template-columns:1fr}
+  .chile{grid-template-columns:1fr;gap:28px;padding:34px 26px}
+  .chile ul{grid-template-columns:1fr;gap:24px}
   .menu{display:none}
   .idioma{margin-left:auto}
   .cifras .wrap{grid-template-columns:1fr 1fr}
@@ -237,6 +255,7 @@ footer nav a{text-decoration:none} footer nav a:hover{color:#eef2ea}
     </a>
     <nav class="menu" aria-label="Secciones">
       <a href="#nosotros" data-i="m0">Nosotros</a>
+      <a href="#paris" data-i="m5">Acuerdo de París</a>
       <a href="#servicios" data-i="m1">Servicios</a>
       <a href="#proceso" data-i="m2">Cómo trabajamos</a>
       <a href="#proyectos" data-i="m3">Proyectos</a>
@@ -256,7 +275,7 @@ footer nav a{text-decoration:none} footer nav a:hover{color:#eef2ea}
   <div class="wrap">
     <p class="eti" data-i="desde">Chile · desde 2008</p>
     <h1 data-i="h1">Bonos de carbono chilenos para <em>compradores de todo el mundo</em></h1>
-    <p class="lead" data-i="lead">Intermediamos certificados de reducción de emisiones de CO₂ y desarrollamos el proyecto de carbono completo: diseño, validación, monitoreo, verificación y financiamiento.</p>
+    <p class="lead" data-i="lead">Intermediamos certificados de reducción de emisiones bajo el Acuerdo de París y en el mercado voluntario, y desarrollamos el proyecto de carbono completo: autorización, diseño, validación, monitoreo, verificación y financiamiento.</p>
     <div class="botones">
       <a class="btn lleno" href="#contacto"><span data-i="cta1">Conversemos su proyecto</span><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"/></svg></a>
       <a class="btn linea" href="#servicios" data-i="cta2">Ver servicios</a>
@@ -265,7 +284,7 @@ footer nav a{text-decoration:none} footer nav a:hover{color:#eef2ea}
   <div class="mercados">
     <div class="wrap">
       <span data-i="merc">Mercados y certificados</span>
-      <ul><li>EUAs</li><li>CERs</li><li>ERUs</li><li>VERs</li><li>Gold Standard VER</li><li>REDD+</li></ul>
+      <ul><li>Art. 6.2 · ITMO</li><li>Art. 6.4 · A6.4ER</li><li>Verra VCS</li><li>Gold Standard</li><li>CORSIA</li><li data-i="mk6">Impuesto verde Chile</li></ul>
     </div>
   </div>
 </section>
@@ -274,7 +293,7 @@ footer nav a{text-decoration:none} footer nav a:hover{color:#eef2ea}
   <div class="wrap">
     <div class="cifra"><b>2008</b><span data-i="c1">año de fundación en Chile</span></div>
     <div class="cifra"><b>4</b><span data-i="c2">líneas de servicio, del proyecto a la venta</span></div>
-    <div class="cifra"><b>6</b><span data-i="c3">tipos de certificados, regulados y voluntarios</span></div>
+    <div class="cifra"><b>6</b><span data-i="c3">mercados y estándares, regulados y voluntarios</span></div>
     <div class="cifra"><b>40<sup>%</sup></b><span data-i="c4">menos en estudios con subsidios de Corfo, como máximo</span></div>
   </div>
 </section>
@@ -283,13 +302,53 @@ footer nav a{text-decoration:none} footer nav a:hover{color:#eef2ea}
   <div class="wrap">
     <figure>
       <img src="img/araucarias.jpg" alt="Bosque de araucarias en el sur de Chile" loading="lazy" width="1400" height="933">
-      <figcaption class="sello"><b data-i="kioto">Kioto</b><span data-i="sello">Intermediamos bonos chilenos en el primer período de cumplimiento del Protocolo.</span></figcaption>
+      <figcaption class="sello"><b data-i="kioto">Kioto → París</b><span data-i="sello">Comenzamos en el Protocolo de Kioto y hoy trabajamos con las reglas del Acuerdo de París.</span></figcaption>
     </figure>
     <div>
       <p class="eti" data-i="n_eti">Nosotros</p>
-      <h2 data-i="n_h2">Más de una década conectando proyectos chilenos con el mercado internacional</h2>
+      <h2 data-i="n_h2">Más de 15 años en el mercado del carbono, de Kioto a París</h2>
       <p class="grande" data-i="n_p1">Allianz Zero Emissions S.A. se fundó en 2008 para intermediar reducciones de emisiones de CO₂. En el primer período de cumplimiento del Protocolo de Kioto llevamos bonos de carbono chilenos a fondos de inversión, principalmente europeos.</p>
-      <p data-i="n_p2">Hoy acompañamos a dueños y desarrolladores de proyectos en todo el camino: desde la idea y el documento de diseño hasta la verificación, el financiamiento y la venta de los certificados.</p>
+      <p data-i="n_p2">Hoy trabajamos con las reglas del Acuerdo de París: acompañamos a dueños y desarrolladores desde la idea y la autorización del Estado de Chile hasta la verificación, el financiamiento y la venta de los certificados.</p>
+    </div>
+  </div>
+</section>
+
+<section class="paris" id="paris">
+  <div class="wrap">
+    <div class="cabeza">
+      <div>
+        <p class="eti" data-i="a_eti">Acuerdo de París</p>
+        <h2 data-i="a_h2">Las reglas cambiaron: el carbono ahora se transa bajo el Acuerdo de París</h2>
+      </div>
+      <p class="intro" data-i="a_intro">El Acuerdo de París reemplazó al Protocolo de Kioto. Hoy un certificado chileno puede venderse por tres vías, y cada una tiene requisitos distintos. Le ayudamos a elegir la que corresponde y a cumplirlos.</p>
+    </div>
+    <div class="rutas">
+      <article class="ruta">
+        <span class="art"><small data-i="art">Artículo</small>6.2</span>
+        <h3 data-i="a1_h">Acuerdos entre países</h3>
+        <p data-i="a1_p">Chile transfiere reducciones a un país con el que tiene un acuerdo de implementación (con Suiza, desde 2023). El proyecto necesita la autorización del Ministerio del Medio Ambiente, y Chile aplica un ajuste correspondiente para que la reducción no se cuente dos veces.</p>
+        <ul class="tags"><li>ITMO</li><li data-i="at1">Autorización MMA</li><li data-i="at2">Ajuste correspondiente</li></ul>
+      </article>
+      <article class="ruta">
+        <span class="art"><small data-i="art">Artículo</small>6.4</span>
+        <h3 data-i="a2_h">Mecanismo de la ONU</h3>
+        <p data-i="a2_p">Es el mecanismo de créditos de Naciones Unidas que reemplaza al Mecanismo de Desarrollo Limpio (MDL) de Kioto. Emite certificados A6.4ER: los primeros se emitieron en 2026, y los proyectos MDL pueden pedir su traspaso.</p>
+        <ul class="tags"><li>A6.4ER</li><li data-i="at3">Traspaso desde MDL</li></ul>
+      </article>
+      <article class="ruta">
+        <span class="art"><small data-i="art">Mercado</small><span data-i="a3_art">Voluntario</span></span>
+        <h3 data-i="a3_h">Empresas que compensan por decisión propia</h3>
+        <p data-i="a3_p">Usa estándares como Verra y Gold Standard. Los compradores piden cada vez más que el crédito cuente con autorización del artículo 6, y las aerolíneas solo pueden usar créditos aceptados por CORSIA.</p>
+        <ul class="tags"><li>Verra VCS</li><li>Gold Standard</li><li>CORSIA</li></ul>
+      </article>
+    </div>
+    <div class="chile">
+      <h3 data-i="chile_h">Lo que rige en Chile</h3>
+      <ul>
+        <li><b data-i="ch1_b">Decreto 32 del Ministerio del Medio Ambiente</b><span data-i="ch1">Publicado en el Diario Oficial el 13-12-2025. Regula los certificados de los artículos 6.2 y 6.4: consideración previa, autorización, registro y transferencia.</span></li>
+        <li><b data-i="ch2_b">Acuerdo con Suiza</b><span data-i="ch2">Firmado en 2023. Al 2026 el Ministerio ya autorizó varios proyectos chilenos para transferir ITMO a Suiza.</span></li>
+        <li><b data-i="ch3_b">Impuesto verde</b><span data-i="ch3">Las empresas afectas pueden compensar parte del impuesto con certificados de proyectos ejecutados en Chile, según el Decreto 4 de 2023.</span></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -307,19 +366,20 @@ footer nav a{text-decoration:none} footer nav a:hover{color:#eef2ea}
       <article class="serv">
         <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M6 26h11l4-4h13M34 22l-4-4M34 22l-4 4M34 14H23l-4 4H6M6 18l4-4M6 18l4 4" stroke="currentColor" stroke-width="1.5"/></svg>
         <h3 data-i="s1_h">Bróker de bonos de carbono</h3>
-        <p data-i="s1_p">Intermediamos la venta y compra de certificados de reducción de CO₂, en el mercado regulado y en el voluntario.</p>
-        <ul class="tags"><li>EUAs</li><li>CERs</li><li>ERUs</li><li>VERs</li><li>GS VER</li><li>REDD+</li></ul>
+        <p data-i="s1_p">Intermediamos la venta y compra de certificados de reducción de CO₂: ITMO del artículo 6.2, certificados del artículo 6.4 y créditos del mercado voluntario.</p>
+        <ul class="tags"><li>ITMO</li><li>A6.4ER</li><li>Verra VCS</li><li>Gold Standard</li><li>CORSIA</li></ul>
       </article>
       <article class="serv">
         <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="9" y="5" width="22" height="30" rx="1" stroke="currentColor" stroke-width="1.5"/><path d="M14 13h12M14 18h12M14 23h7M22 29l3 3 6-7" stroke="currentColor" stroke-width="1.5"/></svg>
-        <h3 data-i="s2_h">Construcción del proyecto de carbono</h3>
-        <p data-i="s2_p">Preparamos el documento de diseño del proyecto (PDD), lo acompañamos en la validación, el monitoreo y la verificación, y lo asesoramos en la elección de la Entidad Operacional Designada (DOE).</p>
-        <ul class="tags"><li>PIN</li><li>PDD</li><li data-i="t1">Validación</li><li data-i="t2">Monitoreo</li><li data-i="t3">Verificación</li></ul>
+        <h3 data-i="s2_h">Construcción y autorización del proyecto</h3>
+        <p data-i="s2_p">Preparamos el documento de diseño (PDD), tramitamos la consideración previa y la autorización ante el Ministerio del Medio Ambiente cuando el proyecto va por el artículo 6, y lo acompañamos en la validación, el monitoreo y la verificación.</p>
+        <ul class="tags"><li>PDD</li><li data-i="t4">Autorización MMA</li><li data-i="t1">Validación</li><li data-i="t2">Monitoreo</li><li data-i="t3">Verificación</li></ul>
       </article>
       <article class="serv">
         <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M6 32h28M10 32V20M17 32V14M24 32V18M31 32V9" stroke="currentColor" stroke-width="1.5"/><path d="M8 15l8-6 7 4 10-7" stroke="currentColor" stroke-width="1.5"/></svg>
-        <h3 data-i="s3_h">Financiamiento del proyecto</h3>
-        <p data-i="s3_p">Podemos financiar su proyecto de carbono desde la construcción del PDD hasta la venta de los certificados. En ese caso, los certificados futuros son la garantía del financiamiento.</p>
+        <h3 data-i="s3_h">Financiamiento y venta anticipada</h3>
+        <p data-i="s3_p">Financiamos proyectos en etapa temprana a cambio de comprar sus certificados futuros a un precio piso, fijado bajo el precio de mercado (contratos forward). Así el proyecto se construye y el comprador asegura su volumen.</p>
+        <ul class="tags"><li>Forward</li><li data-i="t5">Precio piso</li></ul>
       </article>
     </div>
 
@@ -345,10 +405,10 @@ footer nav a{text-decoration:none} footer nav a:hover{color:#eef2ea}
       <p class="intro" data-i="p_intro">Acompañamos el proyecto de punta a punta, para que el dueño no tenga que coordinar a varios proveedores.</p>
     </div>
     <div class="pasos">
-      <div class="paso"><span class="n">1</span><h3 data-i="p1_h">Idea del proyecto</h3><p data-i="p1_p">Perfil del proyecto (PIN) y evaluación de su potencial de reducción o captura de CO₂.</p></div>
-      <div class="paso"><span class="n">2</span><h3 data-i="p2_h">Diseño y validación</h3><p data-i="p2_p">Documento de diseño (PDD) y apoyo en la validación con la DOE.</p></div>
+      <div class="paso"><span class="n">1</span><h3 data-i="p1_h">Idea y elegibilidad</h3><p data-i="p1_p">Perfil del proyecto (PIN), su potencial de reducción o captura de CO₂ y la vía que le corresponde: artículo 6.2, 6.4 o mercado voluntario.</p></div>
+      <div class="paso"><span class="n">2</span><h3 data-i="p2_h">Autorización y diseño</h3><p data-i="p2_p">Documento de diseño (PDD), autorización del Ministerio del Medio Ambiente cuando corresponde, y validación con una entidad acreditada.</p></div>
       <div class="paso"><span class="n">3</span><h3 data-i="p3_h">Monitoreo y verificación</h3><p data-i="p3_p">Reportes de monitoreo y apoyo en la verificación de las reducciones.</p></div>
-      <div class="paso"><span class="n">4</span><h3 data-i="p4_h">Venta de certificados</h3><p data-i="p4_p">Intermediación con compradores en los mercados del carbono.</p></div>
+      <div class="paso"><span class="n">4</span><h3 data-i="p4_h">Venta y transferencia</h3><p data-i="p4_p">Venta a compradores internacionales y, en el artículo 6.2, transferencia del ITMO con su ajuste correspondiente.</p></div>
     </div>
   </div>
 </section>
@@ -372,9 +432,9 @@ footer nav a{text-decoration:none} footer nav a:hover{color:#eef2ea}
       <ul class="check">
         <li data-i="x1">Estándar y registro donde está inscrito el proyecto, con su número de identificación</li>
         <li data-i="x2">Metodología usada y entidad que validó y verificó</li>
-        <li data-i="x3">Años de emisión (vintage) y toneladas disponibles</li>
+        <li data-i="x3">Años de emisión (vintage), toneladas disponibles, ubicación y fotos reales</li>
         <li data-i="x4">Informes de validación, monitoreo y verificación</li>
-        <li data-i="x5">Ubicación y fotos reales del proyecto</li>
+        <li data-i="x5">Carta de autorización del Estado de Chile (artículo 6) y si tiene ajuste correspondiente</li>
         <li data-i="x6">Un contacto directo que responda en inglés</li>
       </ul>
     </div>
@@ -388,11 +448,12 @@ footer nav a{text-decoration:none} footer nav a:hover{color:#eef2ea}
       <span class="tipo" data-i="y_tipo">Tipo de proyecto · Región</span>
       <h3 data-i="y_n1">Nombre del proyecto</h3>
       <dl>
-        <dt data-i="f1">Estándar</dt><dd>—</dd>
+        <dt data-i="f1">Mecanismo / estándar</dt><dd>—</dd>
         <dt data-i="f2">ID en el registro</dt><dd>—</dd>
         <dt data-i="f3">Metodología</dt><dd>—</dd>
         <dt data-i="f4">Verificador</dt><dd>—</dd>
         <dt data-i="f5">Año de emisión</dt><dd>—</dd>
+        <dt data-i="f7">Autorización art. 6</dt><dd>—</dd>
         <dt data-i="f6">Disponible (tCO₂e)</dt><dd>—</dd>
       </dl>
     </div>
@@ -409,7 +470,7 @@ footer nav a{text-decoration:none} footer nav a:hover{color:#eef2ea}
       <ul class="lista">
         <li data-i="e1">Mercado del carbono: actores, precios y volúmenes transados</li>
         <li data-i="e2">Informes de transacciones de certificados de CO₂</li>
-        <li data-i="e3">Exigencias y diferencias entre los estándares que emiten certificados</li>
+        <li data-i="e3">Reglas del Acuerdo de París (artículos 6.2 y 6.4) y diferencias entre los estándares que emiten certificados</li>
         <li data-i="e4">Potencial de captura de CO₂ en predios de bosque nativo chileno, por especie</li>
         <li data-i="e5">Planes de reforestación y captura de CO₂</li>
         <li data-i="e6">Mercado de agua dulce: principales compradores y certificaciones internacionales</li>
@@ -441,7 +502,8 @@ footer nav a{text-decoration:none} footer nav a:hover{color:#eef2ea}
         <select name="interes">
           <option data-i="o1">Comprar certificados</option>
           <option data-i="o2">Vender los certificados de mi proyecto</option>
-          <option data-i="o3">Desarrollar un proyecto de carbono</option>
+          <option data-i="o3">Desarrollar o autorizar un proyecto de carbono</option>
+          <option data-i="o5">Financiamiento o venta anticipada (forward)</option>
           <option data-i="o4">Estudios para energías renovables</option>
         </select>
       </label>
@@ -573,6 +635,75 @@ const T = {
   aviso_err:"お名前と正しいメールアドレスを入力してください。"
  }
 };
+// Acuerdo de París (actualización 14-12-2026)
+Object.assign(T.en, {
+  m5:"Paris Agreement",
+  lead:"We broker emission reduction credits under the Paris Agreement and in the voluntary market, and develop the complete carbon project: authorization, design, validation, monitoring, verification and financing.",
+  mk6:"Chile green tax", c3:"markets and standards, compliance and voluntary",
+  kioto:"Kyoto → Paris", sello:"We started under the Kyoto Protocol and today work under the rules of the Paris Agreement.",
+  n_h2:"More than 15 years in the carbon market, from Kyoto to Paris",
+  n_p2:"Today we work under the rules of the Paris Agreement: we support project owners and developers from the idea and the Chilean government's authorization through to verification, financing and the sale of the credits.",
+  a_eti:"Paris Agreement", a_h2:"The rules have changed: carbon is now traded under the Paris Agreement",
+  a_intro:"The Paris Agreement replaced the Kyoto Protocol. Today a Chilean credit can be sold through three routes, each with its own requirements. We help you choose the right one and meet them.",
+  art:"Article", a1_h:"Agreements between countries",
+  a1_p:"Chile transfers reductions to a country it has an implementation agreement with (Switzerland, since 2023). The project needs authorization from Chile's Ministry of the Environment, and Chile applies a corresponding adjustment so the reduction is not counted twice.",
+  at1:"MMA authorization", at2:"Corresponding adjustment",
+  a2_h:"The UN mechanism",
+  a2_p:"The United Nations crediting mechanism that replaces the Kyoto Clean Development Mechanism (CDM). It issues A6.4ERs: the first were issued in 2026, and CDM projects can apply to transition.",
+  at3:"CDM transition", a3_art:"Voluntary", a3_h:"Companies that offset by choice",
+  a3_p:"It uses standards such as Verra and Gold Standard. Buyers increasingly ask for credits with Article 6 authorization, and airlines can only use credits accepted under CORSIA.",
+  chile_h:"What applies in Chile",
+  ch1_b:"Ministry of the Environment Decree 32", ch1:"Published in the Official Gazette on 13 December 2025. It governs Article 6.2 and 6.4 credits: prior consideration, authorization, registration and transfer.",
+  ch2_b:"Agreement with Switzerland", ch2:"Signed in 2023. By 2026 the Ministry had already authorized several Chilean projects to transfer ITMOs to Switzerland.",
+  ch3_b:"Green tax", ch3:"Taxed companies can offset part of the tax with credits from projects carried out in Chile, under Decree 4 of 2023.",
+  s1_p:"We broker the sale and purchase of CO₂ reduction credits: Article 6.2 ITMOs, Article 6.4 credits and voluntary-market credits.",
+  s2_h:"Project development and authorization",
+  s2_p:"We prepare the Project Design Document (PDD), handle prior consideration and authorization with Chile's Ministry of the Environment when the project follows Article 6, and support validation, monitoring and verification.",
+  t4:"MMA authorization", t5:"Floor price",
+  s3_h:"Financing and forward sales",
+  s3_p:"We finance early-stage projects in exchange for buying their future credits at a floor price set below the market price (forward contracts). The project gets built and the buyer secures its volume.",
+  p1_h:"Idea and eligibility", p1_p:"Project Idea Note (PIN), CO₂ reduction or capture potential, and the right route: Article 6.2, 6.4 or the voluntary market.",
+  p2_h:"Authorization and design", p2_p:"Project Design Document (PDD), authorization from the Ministry of the Environment where needed, and validation with an accredited body.",
+  p4_h:"Sale and transfer", p4_p:"Sale to international buyers and, under Article 6.2, transfer of the ITMO with its corresponding adjustment.",
+  f1:"Mechanism / standard", f7:"Article 6 authorization",
+  x3:"Vintages, available tonnes, location and real photos", x5:"The Chilean government's letter of authorization (Article 6) and whether a corresponding adjustment applies",
+  e3:"Paris Agreement rules (Articles 6.2 and 6.4) and differences between the standards that issue credits",
+  o3:"Developing or authorizing a carbon project", o5:"Financing or forward sale"
+});
+Object.assign(T.ja, {
+  m5:"パリ協定",
+  lead:"パリ協定とボランタリー市場における排出削減クレジットの仲介と、炭素プロジェクトの承認取得・設計・有効化審査・モニタリング・検証・資金調達までを一貫して行います。",
+  mk6:"チリ炭素税（グリーン税）", c3:"規制市場とボランタリー市場の制度・基準",
+  kioto:"京都 → パリ", sello:"京都議定書の時代から活動し、現在はパリ協定のルールのもとで取引しています。",
+  n_h2:"京都からパリへ。15年以上にわたる炭素市場での実績",
+  n_p2:"現在はパリ協定のルールに基づき、構想とチリ政府の承認取得から、検証、資金調達、クレジットの売却まで、プロジェクトの所有者・開発者に伴走しています。",
+  a_eti:"パリ協定", a_h2:"ルールは変わりました。炭素クレジットは今、パリ協定のもとで取引されます",
+  a_intro:"パリ協定は京都議定書に代わる枠組みです。現在、チリのクレジットは3つのルートで販売でき、それぞれ要件が異なります。最適なルートの選定と要件への対応を支援します。",
+  art:"第6条", a1_h:"国家間の協力的アプローチ",
+  a1_p:"チリは、実施協定を結んだ国（2023年からスイス）に削減量を移転します。プロジェクトにはチリ環境省の承認が必要で、同じ削減量が二重に計上されないよう、チリが相当調整を行います。",
+  at1:"環境省の承認", at2:"相当調整",
+  a2_h:"国連のメカニズム",
+  a2_p:"京都議定書のクリーン開発メカニズム（CDM）に代わる国連のクレジットメカニズムです。A6.4ERを発行し、2026年に最初のクレジットが発行されました。CDMプロジェクトは移行を申請できます。",
+  at3:"CDMからの移行", a3_art:"ボランタリー", a3_h:"企業が自主的にオフセットする市場",
+  a3_p:"VerraやGold Standardなどの基準が使われます。購入者は第6条の承認を受けたクレジットを求めることが増えており、航空会社はCORSIAで認められたクレジットしか使用できません。",
+  chile_h:"チリの制度",
+  ch1_b:"チリ環境省 政令第32号", ch1:"2025年12月13日に官報で公布。第6条2項・4項のクレジットについて、事前審査、承認、登録、移転を定めています。",
+  ch2_b:"スイスとの協定", ch2:"2023年に署名。2026年までに、チリ環境省はスイスへITMOを移転する複数のチリのプロジェクトを承認しています。",
+  ch3_b:"炭素税（グリーン税）", ch3:"課税対象の企業は、チリ国内で実施されたプロジェクトのクレジットにより、税の一部を相殺できます（2023年政令第4号）。",
+  s1_p:"CO₂削減クレジットの売買を仲介します。第6条2項のITMO、第6条4項のクレジット、ボランタリー市場のクレジットを取り扱います。",
+  s2_h:"プロジェクトの組成と承認取得",
+  s2_p:"プロジェクト設計書（PDD）を作成し、第6条のルートの場合はチリ環境省への事前審査・承認申請を行い、有効化審査・モニタリング・検証を支援します。",
+  t4:"環境省の承認", t5:"最低価格",
+  s3_h:"資金提供と先渡し購入",
+  s3_p:"初期段階のプロジェクトに資金を提供し、その対価として将来のクレジットを、市場価格より低く設定した最低価格で購入します（フォワード契約）。プロジェクトは建設を進められ、購入者は取引量を確保できます。",
+  p1_h:"構想と適格性", p1_p:"プロジェクト概要書（PIN）、CO₂削減・吸収ポテンシャル、そして適したルート（第6条2項、4項、ボランタリー市場）の判断。",
+  p2_h:"承認と設計", p2_p:"プロジェクト設計書（PDD）、必要に応じてチリ環境省の承認、認定機関による有効化審査。",
+  p4_h:"売却と移転", p4_p:"海外の購入者への売却と、第6条2項の場合は相当調整を伴うITMOの移転。",
+  f1:"メカニズム／基準", f7:"第6条の承認",
+  x3:"ヴィンテージ、提供可能なトン数、所在地と実際の写真", x5:"チリ政府の承認書（第6条）と相当調整の有無",
+  e3:"パリ協定（第6条2項・4項）のルールと、クレジットを発行する各基準の違い",
+  o3:"炭素プロジェクトの組成・承認取得", o5:"資金提供・先渡し購入（フォワード）"
+});
 const ES = {};
 document.querySelectorAll('[data-i]').forEach(el => { if(!(el.dataset.i in ES)) ES[el.dataset.i] = el.innerHTML; });
 ES.aviso_ok = "Gracias. En esta propuesta el formulario todavía no envía; en la página real la consulta llegará al correo de la empresa.";
